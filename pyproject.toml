@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "nautobot-cellular-sot"
-version = "1.0.0"
+version = "1.0.1"
 description = "Authoritative Nautobot source of truth for cellular routers, SIM cards, and carrier profiles."
 authors = ["Lipford Dutch"]
 license = "Apache-2.0"
@@ -198,7 +198,7 @@ build-backend = "poetry.core.masonry.api"
 [tool.towncrier]
 package = "nautobot_cellular_sot"
 directory = "changes"
-filename = "docs/admin/release_notes/version_X.Y.md"
+filename = "docs/admin/release_notes/version_1.0.md"
 template = "development/towncrier_template.j2"
 start_string = "<!-- towncrier release notes start -->"
 issue_format = "[#{issue}](https://github.com/Lipford-Dutch/nautobot-wireless-cellular-sot-app/issues/{issue})"
