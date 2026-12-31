@@ -5813,15 +5813,14 @@ typing-extensions = ">=4.15.0"
 
 [[package]]
 name = "pymdown-extensions"
-version = "12.3"
+version = "11.0.2"
 description = "Extension pack for Python Markdown."
 optional = false
 python-versions = ">=3.10"
 groups = ["docs"]
-markers = "python_version < \"3.12\""
 files = [
-    {file = "pymdown_extensions-12.3-py3-none-any.whl", hash = "sha256:345493a8e3497e24382902903a1c43a28e34a52f2b7571a1c9641429b820ca74"},
-    {file = "pymdown_extensions-12.3.tar.gz", hash = "sha256:a7f2a4e0bc60c6e6babfa7922cfb3b01cd640eb00fb208f3c582e12bae00ea67"},
+    {file = "pymdown_extensions-11.0.2-py3-none-any.whl", hash = "sha256:259910762019732caa1dfd76f3faa62c59f191d46573e80bcb1d13c0f675bbe5"},
+    {file = "pymdown_extensions-11.0.2.tar.gz", hash = "sha256:9506fcbe66fa355a775b768084334238dd6805020ac4b92bea0c0dda6f8f223d"},
 ]
 
 [package.dependencies]
@@ -5830,26 +5829,6 @@ pyyaml = "*"
 
 [package.extras]
 extra = ["pygments (>=2.19.1)"]
-
-[[package]]
-name = "pymdown-extensions"
-version = "14.1"
-description = "Extension pack for Python Markdown."
-optional = false
-python-versions = ">=3.11.5"
-groups = ["docs"]
-markers = "python_version >= \"3.12\""
-files = [
-    {file = "pymdown_extensions-14.1-py3-none-any.whl", hash = "sha256:b2807d66b11fe7d0f870c0e1a599146c7aeec48799506b871968fcba508ce665"},
-    {file = "pymdown_extensions-14.1.tar.gz", hash = "sha256:631014f666999ef18724be596a808ed0e88a3b3d44c7fb160048ba031ce8dcbe"},
-]
-
-[package.dependencies]
-markdown = ">=3.11.0"
-pyyaml = "*"
-
-[package.extras]
-extra = ["pygments (>=2.20.0)"]
 
 [[package]]
 name = "python-crontab"
@@ -7925,4 +7904,4 @@ all = []
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<3.15"
-content-hash = "61929f60789a1224fe0493bc3485f850119b32016b5d8ab8cd35a2533a9c4064"
+content-hash = "e695962462ac812b2c7f5972f42ced37989bbfbaa74b7e9054b3e67a2ca157f8"
