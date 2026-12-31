@@ -8,8 +8,12 @@ Production v1 Nautobot Cellular SoT App.
 ## Branch Model
 
 - `main`: production branch and default GitHub target
-- `development`: integration branch
-- `initial-dev`: first implementation branch
+- `development`: integration branch, and the source branch the "Prepare
+  Release" workflow uses when preparing a release against `main`
+
+The original `initial-dev` (first implementation) and
+`release/1.0.0-production` branches were fully merged into `main` and have
+been deleted.
 
 Current public status: Production. Treat `main` as the deployable branch, and
 use pull requests for all documentation, workflow, and app changes.

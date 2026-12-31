@@ -21,6 +21,9 @@ release publication follows the protected pull-request and tag workflow.
 The repository owner approved preparation of Production v1.0.0 on August 29,
 2026. The dependency lock was refreshed to fixed releases, including Nautobot
 3.2.3, Django 5.2.17, sqlparse 0.6.0, cryptography 50.0.1, GitPython 3.1.61,
-Pillow 12.3.0, and PyJWT 2.13.0. Expanded performance targets, vendor collector
-selection, and migration scope must be reviewed during v2 planning on October
-1, 2026.
+Pillow 12.3.0, and PyJWT 2.13.0. The dependency lock was refreshed again for
+v1.0.1 to pick up Nautobot 3.2.8 and Django 5.2.20, which carry fixes for
+GHSA-gpjq-54xp-rrj5, GHSA-hjmc-4p4r-6fhx, and the critical
+GHSA-c7wh-8726-4mmj SQL injection advisory. Expanded performance targets,
+vendor collector selection, and migration scope remain to be reviewed during
+v2 planning — see [V2 Planning](v2_planning.md) for current status.
