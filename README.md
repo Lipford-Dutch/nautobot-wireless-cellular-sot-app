@@ -80,6 +80,7 @@ The standalone product page is available at [`cellular.html`](https://github.com
 
 The documentation copy is available at [`docs/cellular.html`](https://github.com/Lipford-Dutch/nautobot-wireless-cellular-sot-app/blob/main/docs/cellular.html) for static publishing workflows.
 
-Production v1 planning is complete. The v2 specification and planning review is
-due **October 1, 2026**, with v2 delivery targeted for **end of 2026**.
+Production v1 planning is complete. See [V2 Planning](docs/admin/v2_planning.md)
+for current status — the original October 1, 2026 review date has passed
+without a tracked outcome and needs to be reset.
 
