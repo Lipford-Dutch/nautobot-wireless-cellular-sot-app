@@ -13,7 +13,7 @@ Nautobot Cellular SoT App is the production authoritative management layer for c
 - Python module: `nautobot_cellular_sot`
 - GitHub repository: `Lipford-Dutch/nautobot-wireless-cellular-sot-app`
 - Production branch: `main`
-- Development branches: `development`, `initial-dev`
+- Development branch: `development`
 - License: Apache-2.0
 - Development status: Production (`v1.0.0`)
 
