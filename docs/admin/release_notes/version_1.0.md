@@ -1,3 +1,18 @@
+
+## [v1.0.1 (2026-12-30)](https://github.com/Lipford-Dutch/nautobot-wireless-cellular-sot-app/releases/tag/v1.0.1)
+
+### Security
+
+- [#dependency_refresh](https://github.com/Lipford-Dutch/nautobot-wireless-cellular-sot-app/issues/dependency_refresh) - Regenerated `poetry.lock` against current upstream indices, picking up Nautobot 3.2.8 (fixes GHSA-gpjq-54xp-rrj5 stored XSS and GHSA-hjmc-4p4r-6fhx Import Objects permission bypass) and Django 5.2.20 (fixes GHSA-c7wh-8726-4mmj, a critical SQL injection in range and percent-sign lookups). Also refreshes multidict, aiohttp, oauthlib, graphql-core, certifi, pillow, gitpython, urllib3, pyjwt, djangorestframework, mkdocs-material, and other transitive runtime/dev dependencies to their latest compatible releases, consolidating the open Dependabot queue.
+
+### Added
+
+- [#cellular_sot](https://github.com/Lipford-Dutch/nautobot-wireless-cellular-sot-app/issues/cellular_sot) - Added the initial Cellular SoT app package with models, dashboard, API endpoints, GraphQL types, Device detail integration, SSoT scaffolding, tests, documentation, and a standalone marketing page.
+
+### Changed
+
+- [#alpha_marketing](https://github.com/Lipford-Dutch/nautobot-wireless-cellular-sot-app/issues/alpha_marketing) - Updated the README, handoff notes, documentation overview, and standalone product page with current repository positioning, discussion links, screenshot previews, and corrected plugin configuration examples.
+
 # Production v1.0 Release Notes
 
 ## [v1.0.0] - 2026-08-29
